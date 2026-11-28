@@ -7,7 +7,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Build packages
-        run: make package SDK_ARCH=arm_cortex-a9
+        run: make package SDK_ARCH=arm_cortex-a9 SDK_VERSION=25.12.6
       - name: Collect packages
         run: |
           mkdir -p out
