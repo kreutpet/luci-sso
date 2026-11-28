@@ -12,7 +12,7 @@ export GID := $(shell id -g)
 export PKI_CURVE := prime256v1
 export NODE_VERSION := 25
 export ALPINE_VERSION := 3.23
-export SDK_VERSION := 24.10.5
+export SDK_VERSION := 25.12.6
 
 # Architecture Resolution (Authoritative SDK Model)
 # 1. Determine SDK_ARCH (Manual override > Host detection)
