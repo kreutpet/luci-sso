@@ -1,0 +1,14 @@
+name: Build ath79-nand
+on: workflow_dispatch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build packages
+        run: make package SDK_ARCH=ath79-nand SDK_VERSION=25.12.6
+      - uses: actions/upload-artifact@v4
+        with:
+          name: luci-sso-ath79-nand
+          path: bin/lib/ath79-nand/25.12.6/packages/
